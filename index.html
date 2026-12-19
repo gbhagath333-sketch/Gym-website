@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iron Paradise Gym — Bengaluru</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#111;color:#fff}
+header{padding:20px;display:flex;justify-content:space-between;align-items:center;background:#000}
+.logo{font-size:24px;font-weight:bold;color:#ff3b30}
+nav a{color:#fff;text-decoration:none;margin-left:20px}
+.hero{padding:80px 20px;text-align:center;background:linear-gradient(135deg,#1a1a1a,#330000)}
+.hero h1{font-size:48px;margin-bottom:15px}
+.hero p{color:#ccc;margin-bottom:25px}
+.btn{background:#ff3b30;color:#fff;padding:14px 30px;border:none;border-radius:8px;font-size:16px;cursor:pointer}
+section{padding:60px 20px;max-width:1000px;margin:auto}
+h2{text-align:center;margin-bottom:30px;font-size:32px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#1c1c1c;padding:25px;border-radius:12px;text-align:center}
+.price{font-size:36px;color:#ff3b30;font-weight:bold}
+footer{text-align:center;padding:25px;background:#000;color:#888}
+</style>
+</head>
+<body>
+<header><div class="logo">IRON PARADISE</div>
+<nav><a href="#plans">Plans</a><a href="#timings">Timings</a><a href="#contact">Contact</a></nav></header>
+<div class="hero"><h1>Train Hard. Stay Humble.</h1>
+<p>Bengaluru's friendly neighbourhood gym — strength, cardio and personal training.</p>
+<button class="btn" onclick="document.getElementById('plans').scrollIntoView()">View Plans</button></div>
+<section id="plans"><h2>Membership Plans</h2><div class="cards">
+<div class="card"><h3>Monthly</h3><div class="price">₹1,499</div><p>Full gym access</p></div>
+<div class="card"><h3>Quarterly</h3><div class="price">₹3,999</div><p>Save ₹498</p></div>
+<div class="card"><h3>Yearly</h3><div class="price">₹11,999</div><p>Best value + diet plan</p></div>
+</div></section>
+<section id="timings"><h2>Timings</h2><p style="text-align:center">Mon–Sat: 5 AM – 10 PM<br>Sunday: 7 AM – 12 PM</p></section>
+<section id="contact"><h2>Contact</h2><p style="text-align:center">📍 Bengaluru, Karnataka<br>📞 +91 90000 00000</p></section>
+<footer>© 2026 Iron Paradise Gym</footer>
+</body></html>
